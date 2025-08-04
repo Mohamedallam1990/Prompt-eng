@@ -13,7 +13,7 @@ services:
       - POSTGRES_SERVER=db
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
-      - POSTGRES_DB=ai_prompt_engineer
+      - POSTGRES_DB=prompt_eng
       - POSTGRES_PORT=5432
       - REDIS_HOST=redis
       - REDIS_PORT=6379
@@ -45,7 +45,7 @@ services:
     environment:
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
-      - POSTGRES_DB=ai_prompt_engineer
+      - POSTGRES_DB=prompt_eng
     ports:
       - "5432:5432"
 

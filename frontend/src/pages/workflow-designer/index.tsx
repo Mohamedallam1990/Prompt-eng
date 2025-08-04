@@ -103,7 +103,7 @@ export default function WorkflowDesigner() {
   });
 
   return (
-    <MainLayout title="Workflow Designer | AI Prompt Engineer Pro">
+    <MainLayout title="Workflow Designer | Prompt-eng">
       <div className="space-y-8">
         <div className="sm:flex sm:items-center sm:justify-between">
           <div>

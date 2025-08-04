@@ -103,4 +103,4 @@ Please update documentation when making changes:
 
 ## Thank You
 
-Your contributions help make AI Prompt Engineer Pro better for everyone. We appreciate your time and effort!
+Your contributions help make Prompt-eng better for everyone. We appreciate your time and effort!

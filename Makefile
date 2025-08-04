@@ -1,4 +1,4 @@
-# AI Prompt Engineer Pro Makefile
+# Prompt-eng Makefile
 
 .PHONY: help up down build logs ps shell-backend shell-frontend migrate test-backend test-frontend lint format clean
 

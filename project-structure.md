@@ -1,7 +1,7 @@
-# AI Prompt Engineer Pro - Project Structure
+# Prompt-eng - Project Structure
 
 ```
-ai-prompt-engineer-pro/
+prompt-eng/
 ├── frontend/                  # React + Next.js frontend application
 │   ├── public/                # Static assets
 │   ├── src/

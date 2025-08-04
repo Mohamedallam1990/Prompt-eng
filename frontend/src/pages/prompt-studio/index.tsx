@@ -91,7 +91,7 @@ export default function PromptStudio() {
   });
 
   return (
-    <MainLayout title="Prompt Studio | AI Prompt Engineer Pro">
+    <MainLayout title="Prompt Studio | Prompt-eng">
       <div className="space-y-8">
         <div className="sm:flex sm:items-center sm:justify-between">
           <div>

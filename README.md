@@ -54,7 +54,7 @@ Prompt-eng transforms complex AI prompt engineering and workflow automation into
    # Database
    POSTGRES_USER=postgres
    POSTGRES_PASSWORD=postgres
-   POSTGRES_DB=ai_prompt_engineer
+   POSTGRES_DB=prompt_eng
    POSTGRES_SERVER=db
    POSTGRES_PORT=5432
    

@@ -2,7 +2,7 @@
 
 ## Setting Up GitHub Repository
 
-This guide will help you set up a GitHub repository for your AI Prompt Engineer Pro project.
+This guide will help you set up a GitHub repository for your Prompt-eng project.
 
 ### Prerequisites
 

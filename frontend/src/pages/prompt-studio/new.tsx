@@ -39,7 +39,7 @@ export default function NewPrompt() {
   };
 
   return (
-    <MainLayout title="Create New Prompt | AI Prompt Engineer Pro">
+    <MainLayout title="Create New Prompt | Prompt-eng">
       <div className="space-y-6">
         <div className="sm:flex sm:items-center sm:justify-between">
           <div className="flex items-center">

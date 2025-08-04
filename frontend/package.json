@@ -1,5 +1,6 @@
 {
-  "name": "ai-prompt-engineer-pro-frontend",
+
+  "name": "prompt-eng-frontend",
   "version": "0.1.0",
   "private": true,
   "scripts": {

@@ -22,8 +22,8 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 app = FastAPI(
-    title="AI Prompt Engineer Pro API",
-    description="Backend API for the AI Prompt Engineer Pro platform",
+    title="Prompt-eng API",
+    description="Backend API for the Prompt-eng platform",
     version="1.0.0",
 )
 

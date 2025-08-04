@@ -35,12 +35,12 @@ const recentItems = [
 
 export default function Dashboard() {
   return (
-    <MainLayout title="Dashboard | AI Prompt Engineer Pro">
+    <MainLayout title="Dashboard | Prompt-eng">
       <div className="space-y-8">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-gray-900">Dashboard</h1>
           <p className="mt-2 text-sm text-gray-600">
-            Welcome to AI Prompt Engineer Pro. Here's an overview of your AI prompt engineering activities.
+            Welcome to Prompt-eng. Here's an overview of your AI prompt engineering activities.
           </p>
         </div>
 
