@@ -1,6 +1,6 @@
 @echo off
-REM AI Prompt Engineer Pro - Setup Script for Windows
-echo Setting up AI Prompt Engineer Pro...
+REM Prompt-eng - Setup Script for Windows
+echo Setting up Prompt-eng...
 
 REM Check if Docker is installed
 docker --version > nul 2>&1

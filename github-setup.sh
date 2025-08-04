@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# AI Prompt Engineer Pro - GitHub Setup Script
-echo "Setting up GitHub repository for AI Prompt Engineer Pro..."
+# Prompt-eng - GitHub Setup Script
+echo "Setting up GitHub repository for Prompt-eng..."
 
 # Check if Git is installed
 if ! command -v git &> /dev/null; then
@@ -23,7 +23,7 @@ git add .
 
 # Commit changes
 echo "Committing files..."
-git commit -m "Initial commit of AI Prompt Engineer Pro"
+git commit -m "Initial commit of Prompt-eng"
 
 echo ""
 echo "Local Git repository setup complete!"
@@ -31,8 +31,7 @@ echo ""
 echo "To push to GitHub:"
 echo "1. Create a new repository on GitHub (https://github.com/new)"
 echo "2. Run the following commands to connect and push to your GitHub repository:"
-echo "   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git"
+echo "   git remote add origin https://github.com/Mohamedallam1990/Prompt-eng.git"
 echo "   git branch -M main"
 echo "   git push -u origin main"
 echo ""
-echo "Replace YOUR-USERNAME and YOUR-REPOSITORY-NAME with your actual GitHub username and repository name."

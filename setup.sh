@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# AI Prompt Engineer Pro - Setup Script
-echo "Setting up AI Prompt Engineer Pro..."
+# Prompt-eng - Setup Script
+echo "Setting up Prompt-eng..."
 
 # Check if Docker is installed
 if ! command -v docker &> /dev/null; then

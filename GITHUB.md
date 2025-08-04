@@ -1,4 +1,4 @@
-# GitHub Integration Guide for AI Prompt Engineer Pro
+# GitHub Integration Guide for Prompt-eng
 
 ## Setting Up GitHub Repository
 
@@ -48,14 +48,14 @@ If you prefer to set up manually, follow these steps:
 
 3. Commit the changes:
    ```bash
-   git commit -m "Initial commit of AI Prompt Engineer Pro"
+   git commit -m "Initial commit of Prompt-eng"
    ```
 
 4. Create a new repository on GitHub at [https://github.com/new](https://github.com/new)
 
 5. Connect your local repository to GitHub:
    ```bash
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git
+   git remote add origin https://github.com/Mohamedallam1990/Prompt-eng.git
    ```
 
 6. Set the main branch and push:

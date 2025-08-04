@@ -1,10 +1,10 @@
-# AI Prompt Engineer Pro
+# Prompt-eng
 
 A SaaS platform that democratizes AI prompt engineering and workflow automation for organizations of all sizes.
 
 ## Overview
 
-AI Prompt Engineer Pro transforms complex AI prompt engineering and workflow automation into an accessible self-service platform. Based on the expertise of professional AI consultants, this platform enables organizations to:
+Prompt-eng transforms complex AI prompt engineering and workflow automation into an accessible self-service platform. Based on the expertise of professional AI consultants, this platform enables organizations to:
 
 - Design and optimize AI prompts for specific business use cases
 - Create automated workflows integrating AI with business tools
@@ -38,8 +38,8 @@ AI Prompt Engineer Pro transforms complex AI prompt engineering and workflow aut
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-org/ai-prompt-engineer-pro.git
-   cd ai-prompt-engineer-pro
+   git clone https://github.com/Mohamedallam1990/Prompt-eng.git
+   cd Prompt-eng
    ```
 
 2. Create a `.env` file in the root directory with the following variables:
@@ -144,6 +144,8 @@ This project includes scripts and templates for GitHub integration:
 - **GitHub Actions**: CI/CD workflows for automated testing and building
 - **Issue Templates**: Structured templates for bug reports and feature requests
 - **Pull Request Template**: Guidelines for submitting pull requests
+
+The project is hosted on GitHub at: [https://github.com/Mohamedallam1990/Prompt-eng.git](https://github.com/Mohamedallam1990/Prompt-eng.git)
 
 For detailed instructions, see the [GitHub Integration Guide](GITHUB.md).
 

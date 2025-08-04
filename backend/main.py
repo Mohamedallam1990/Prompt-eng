@@ -59,7 +59,7 @@ def health_check():
 @app.get("/")
 def root():
     return {
-        "message": "Welcome to AI Prompt Engineer Pro API",
+        "message": "Welcome to Prompt-eng API",
         "docs": "/docs",
         "redoc": "/redoc"
     }

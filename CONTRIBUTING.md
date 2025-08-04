@@ -1,6 +1,6 @@
-# Contributing to AI Prompt Engineer Pro
+# Contributing to Prompt-eng
 
-Thank you for your interest in contributing to AI Prompt Engineer Pro! This document provides guidelines and instructions for contributing to this project.
+Thank you for your interest in contributing to Prompt-eng! This document provides guidelines and instructions for contributing to this project.
 
 ## Code of Conduct
 
