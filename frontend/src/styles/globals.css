@@ -1,0 +1,30 @@
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Smooth transition for dark mode changes */
+  body {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-duration: 200ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Base focus styles */
+  *:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--color-primary-500), 0 0 0 4px var(--color-ring-offset, #fff);
+  }
+  @media (prefers-color-scheme: dark) {
+    *:focus-visible {
+      box-shadow: 0 0 0 2px var(--color-primary-500), 0 0 0 4px #111827;
+    }
+  }
+
+  /* Ensure proper contrast for selection */
+  ::selection {
+    background-color: var(--color-primary-500);
+    color: #fff;
+  }
+}

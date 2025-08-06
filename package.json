@@ -1,0 +1,16 @@
+{
+  "name": "prompt-eng",
+  "version": "1.0.0",
+  "description": "Prompt engineering platform",
+  "main": "index.js",
+  "scripts": {
+    "lint": "echo 'No linter configured'",
+    "type-check": "echo 'No type checker configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "author": "Mohamedallam1990",
+  "license": "MIT",
+  "dependencies": {
+    "class-variance-authority": "^0.7.1"
+  }
+}
